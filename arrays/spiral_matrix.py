@@ -1,5 +1,5 @@
 # matrix=[[1,2,3],[4,5,6],[7,8,9]]
-matrix=[[1, 2, 3, 4], [5, 6, 7, 8]]
+matrix=[[1, 2, 3, 4], [5, 6, 7, 8],[11,12,13,14]]
 # size of rows
 n=len(matrix)
 # size of column
@@ -30,4 +30,3 @@ while(top<=bottom and left<=right):
             ans.append(matrix[i][left])
         left+=1
 print(ans)
-
