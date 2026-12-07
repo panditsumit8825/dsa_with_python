@@ -41,6 +41,6 @@ def two_sum2(arr,target):
         else:
             right-=1
     return "NO"
-arr=[2,6,5,8,11,15,98,16]
+arr=[2,6,5,8,11,15,98,16,91,13]
 target=14
 print(two_sum2(arr,target))
