@@ -50,6 +50,6 @@ def set_matrix_zeros(matrix):
         for i in range(n):
             matrix[i][0] = 0
     return matrix
-matrix=[[1, 1, 1, 1], [1, 0, 1, 1], [1, 1, 0, 1], [0, 1, 1, 1]]
+matrix=[[1, 1, 1, 1], [1, 0, 1, 1], [1, 1, 0, 1], [0, 1, 1, 1],[1,1,0,0,0]]
 print(matrix)
 print(set_matrix_zeros(matrix))
