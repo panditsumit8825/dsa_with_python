@@ -69,5 +69,5 @@ def rearrangment_array(arr):
                 arr[index]=neg[i]
                 index+=1
         return arr
-arr=[-1,2,3,4,-3,1,8,9]
+arr=[-1,2,3,4,-3,1,8,9,13,26]
 print(rearrangment_array(arr))
